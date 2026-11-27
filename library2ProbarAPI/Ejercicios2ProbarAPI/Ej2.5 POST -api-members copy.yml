@@ -1,0 +1,23 @@
+info:
+  name: Ej2.5 POST /api/members copy
+  type: http
+  seq: 14
+
+http:
+  method: POST
+  url: http://localhost:8080/api/members
+  body:
+    type: json
+    data: |-
+      {
+        "name": "",
+        "email": "pedro.com"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

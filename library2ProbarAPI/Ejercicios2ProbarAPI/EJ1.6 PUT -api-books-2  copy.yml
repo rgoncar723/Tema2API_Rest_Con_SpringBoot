@@ -1,0 +1,24 @@
+info:
+  name: EJ1.6 PUT /api/books/2  copy
+  type: http
+  seq: 6
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/books/2
+  body:
+    type: json
+    data: |-
+      {
+        "author" : "Fernando de Rojas",
+        "title" : "La Celestina",
+        "year" : 1500
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
