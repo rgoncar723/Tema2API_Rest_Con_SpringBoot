@@ -1,0 +1,24 @@
+info:
+  name: Crear un miembro
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/members"
+  body:
+    type: json
+    data: |-
+      {
+      "name": "Mario",
+      "email": "mario@gmail.com",
+      "active": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

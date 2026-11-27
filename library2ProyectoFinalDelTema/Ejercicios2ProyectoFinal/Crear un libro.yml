@@ -1,0 +1,24 @@
+info:
+  name: Crear un libro
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/books"
+  body:
+    type: json
+    data: |-
+      {
+        "author" :"El Quijote",
+        "tittle" :"Miguel de Cervantes",
+        "year" : 1605
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
